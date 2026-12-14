@@ -9,7 +9,7 @@ Backend programmer at <a href="https://datadoghq.com">Datadog</a>. In my freetim
 </p>
 
 <h3 align="center">
-  <a href="https://nilges.me">website</a> | <a href="http://resume.nilges.me">resume</a>
+  <a href="https://nilges.me">website</a> | <a href="http://resume.nilges.me">resume</a> | <a href="https://git.chom.sh/wilnil">Forgejo</a>
 </h3>
 
 🏳️‍⚧️ 🏳️‍🌈 ❤️ 
